@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)<br>
 ![Tech Stack](https://img.shields.io/badge/Stack-React%20%7C%20FastAPI%20%7C%20LangChain%20%7C%20Ollama-blue?style=for-the-badge)
 
-JURIQ is a state-of-the-art, highly interactive, multilingual legal assistant powered by a local **Retrieval-Augmented Generation (RAG)** pipeline. Built for the citizens of India, it provides accurate, hallucination-free legal intelligence completely offline (using Ollama and Llama 3) across multiple Indian languages.
+JURIQ is a state-of-the-art, highly interactive, multilingual legal assistant powered by a local **Retrieval-Augmented Generation (RAG)** pipeline. Built for the citizens of India, it provides accurate, hallucination-free legal intelligence completely offline (using Ollama and Llama 3) across multiple Indian language.
 
 ---
 
